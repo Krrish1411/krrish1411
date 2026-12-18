@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Krrish 👋
 
-<!--
-**Krrish1411/krrish1411** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **AI-Assisted Builder & Indie Maker** — turning practical ideas into clean, usable apps across Web, Desktop, and Android.
 
-Here are some ideas to get you started:
+🌐 **Portfolio:** [krrish1411.github.io](https://krrish1411.github.io/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Featured Projects
+- **[Aegis Vault](https://github.com/krrish1411/AegisVault)** — Security-focused vault app built for cross-platform reliability.
+- **[Grow Ledger](https://github.com/krrish1411?GrowLedger)** — Clean ledger & tracking utility designed for everyday use.
+- *(Agar aur repos hain toh yahan add kar dena)*
+
+### 🤝 Let's Build Together
+- Bugs mile ya naye features ka idea ho? Kisi bhi repo pe **Issue** open karo ya **Pull Request** bhejo — contributions are always welcome!
+
+---
+
+### 📊 GitHub Stats
+![Krrish's GitHub stats](https://github-readme-stats.vercel.app/api?username=krrish1411&show_icons=true&theme=tokyonight)
